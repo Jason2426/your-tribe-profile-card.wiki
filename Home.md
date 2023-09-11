@@ -1,5 +1,5 @@
 # Welkom
-
+Live url : https://jason2426.github.io/your-tribe-profile-card/visitekaart/
 ## Analyseren
 Ik heb de opdracht globaal doorgenomen waardoor ik een aantal stappen heb misgelopen/overgeslagen. Wat ik de volgende keer moet doen is de opdracht rustig doornemen en eventueel meerdere keren totdat ik alles doorheb. Conclusie : ik ben dus over het algemeen te gehaast te werk gegaan en heb niet volledig volgens de opdracht gewerkt.
 
