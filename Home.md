@@ -10,6 +10,9 @@ Ik heb niet helemaal volgens de opdrachten gewerkt zoals ik al eerder zei. Dus h
 
 ![schets2](https://github.com/Jason2426/your-tribe-profile-card/assets/143999883/2e49c0b0-5979-4640-902c-e703e0da3d09)
 
+
+![IMG_5670](https://github.com/Jason2426/your-tribe-profile-card/assets/143999883/d899cc6a-a494-4ed6-b639-6faed921f76b)
+
 ![image](https://github.com/Jason2426/your-tribe-profile-card/assets/143999883/f1d36eb9-ce9e-432e-96de-9fd11e9394b7)
 
 ## Bouwen
