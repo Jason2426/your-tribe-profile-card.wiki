@@ -27,6 +27,11 @@ Zie hieronder mijn eerste regels code (visitekaart nog lang niet af)
 
 ### Week 2
 
-In week 2 heb ik geleerd wat semantisch HTML is. 
+In week 2 zijn we begonnen met het maken van een squadpage en hebben we het teamcanvas bord ingevuld. Ik ben nogmaals over mezelf achter nieuwe dingen gekomen zoals mijn sterktes en zwaktes. Ook heb ik persoonlijke doelen m
 
-In week 2 
+### Week 3 
+
+In week 3 heb ik geleerd wat semantisch HTML is en onder andere geleerd dat divs onhandig zijn en dus niet semantisch. Voorbeelden van semantische html <article> <aside> <footer> <header> <main> <nav> <section>. Dus door semantisch HTML te schrijven krijg je onder andere een snellere laadtijd en een betere toegankelijkheid op je website. Ook ben ik erachter gekomen door het samenwerken dat ik vaak het initiatief neem en beter geworden ben in het geven van feedback, wat een van mijn persoonlijke doelen was die ik heb gesteld aan het begin van de week. 
+
+
+
