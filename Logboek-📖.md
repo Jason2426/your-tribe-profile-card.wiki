@@ -33,7 +33,7 @@ In week 2 zijn we begonnen met het maken van een squadpage en hebben we het team
 
 In week 3 heb ik geleerd wat semantisch HTML is en onder andere geleerd dat divs onhandig zijn en dus niet semantisch. Voorbeelden van semantische html <article> <aside> <footer> <header> <main> <nav> <section>. Dus door semantisch HTML te schrijven krijg je onder andere een snellere laadtijd en een betere toegankelijkheid op je website. Ook ben ik erachter gekomen door het samenwerken dat ik vaak het initiatief neem en beter geworden ben in het geven van constructieve feedback, wat een van mijn persoonlijke doelen was die ik heb gesteld aan het begin van de vorige week. 
 
-Verder hebben we een workshop gehad over toegankelijkheid en ik heb daardoor wat meer besef gekregen over hoe belangrijk het is voor mensen met een beperking.
+Verder hebben we een workshop gehad over toegankelijkheid en ik heb daardoor wat meer besef gekregen over hoe belangrijk het is voor mensen met een beperking. Aannames zijn slecht<
 
 
 
