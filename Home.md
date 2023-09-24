@@ -19,7 +19,7 @@ Ik heb niet helemaal volgens de opdrachten gewerkt zoals ik al eerder zei. Dus h
 Het bouwen gaat redelijk, ook omdat ik nog kennis heb van mijn vooropleiding. 
 
 ## Intergreren
-Live url : https://jason2426.github.io/your-tribe-profile-card/visitekaart/ (Nog niet af)
+Live url : https://jason2426.github.io/your-tribe-profile-card/ (Nog niet af)
 
 ## Testen
 -
