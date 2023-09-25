@@ -39,5 +39,7 @@ Aan het einde van week 3 hebben we de checkpoints gedaan en heb ik bewijslast op
 
 ### Week 4  
 
+In week 4 zijn we aan de slag gegaan met sprint 2, iedereen mocht zelf een opdracht uit kiezen en ik heb de handprint - footprint opdracht uitgekozen omdat het mij een super interessant onderwerp leek voor een project. Samen met het groepje hebben we een moodboard gemaakt en een briefing geschreven die Anna heeft gestuurd naar de werkgever. 
+
 
 
